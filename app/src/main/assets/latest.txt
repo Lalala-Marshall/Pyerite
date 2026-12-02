@@ -1,11 +1,11 @@
 {
-  "build_number": "3754864",
-  "release_date": "2026-11-27T11:07:09Z",
-  "completion_time": "2026-11-27T11:23:21.924564",
+  "build_number": "3772124",
+  "release_date": "2026-12-02T11:06:48Z",
+  "completion_time": "2026-12-02T11:37:43.452938",
   "icon_version": 18,
   "icon_sha256": "cdd4c17130c35d1235f1aba310e85cf59b4d2f5a4bdece26244d1684d9bca0df",
-  "sde_sha256": "cc8d8fb01cca946f90e111b15ba67d700b0df446cc83c37b6e5787ff75aaca75",
-  "item_db_zh_sha256": "a7f47b14d0115c93fda85050a9e5d8e8879d1f2e3bdca06470e6250299e5eb2f",
-  "item_db_en_sha256": "0f769a0fdbd771f80dbe75528f4e7e198520a6115c1b22e2e493d995d044ed52",
+  "sde_sha256": "a69b7ba3147807339917a05c4391efd1286d67f1dea9c262c57de34057995bde",
+  "item_db_zh_sha256": "a3dde028de4f37efacb9cefa36b4248c369ab8ab6d182a4e7c95ffaa3eb49796",
+  "item_db_en_sha256": "837f1f867690df6159dd05c32b685d3bce9c8e213d8d67f599dcfb0f15c3b772",
   "patch_number": 0
 }
