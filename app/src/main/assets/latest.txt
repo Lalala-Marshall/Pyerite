@@ -1,11 +1,11 @@
 {
-  "build_number": "3787317",
-  "release_date": "2026-12-07T11:06:46Z",
-  "completion_time": "2026-12-07T11:29:44.347982",
-  "icon_version": 18,
-  "icon_sha256": "cdd4c17130c35d1235f1aba310e85cf59b4d2f5a4bdece26244d1684d9bca0df",
-  "sde_sha256": "acb6b5e4b10e44ee6f9d674322cd920b554678fe7a42b2b1d411faa6d2689f38",
-  "item_db_zh_sha256": "a38e8b7f8aac7f6a7fa5a0dd7f40e1dcc082b73f9c1eecd2e7ca5de2780dd36c",
-  "item_db_en_sha256": "a346653324ebe8e0efe4fcc66d8710e01c1ebc8de614520c216f50ca8bd579be",
+  "build_number": "3798390",
+  "release_date": "2026-12-08T11:07:20Z",
+  "completion_time": "2026-12-08T11:35:05.643745",
+  "icon_version": 19,
+  "icon_sha256": "e937f079acf455f6510764859c319105c2c0d96ec90a9b66df0bf220331567ae",
+  "sde_sha256": "ea61ad2dc431a32257d950da9d66bb547eaf80eb424f183f2e44bf2272028855",
+  "item_db_zh_sha256": "de678fae9c1807ad5334f1be5e62b539692dc83ad1ca89fe10f6195e780b2be1",
+  "item_db_en_sha256": "3ce28c75a1b29f3d6f55b8179649af4b77824cb12dbec8c88ce7a4e9ad79f13c",
   "patch_number": 0
 }
