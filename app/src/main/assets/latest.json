@@ -1,19 +1,19 @@
 {
-  "build_number": "3844434",
-  "release_date": "2026-12-15T11:07:06Z",
-  "completion_time": "2026-12-15T12:13:24.024949",
+  "build_number": "3851707",
+  "release_date": "2026-12-16T11:08:33Z",
+  "completion_time": "2026-12-16T12:49:18.261285",
   "icon_version": 20,
   "icon_sha256": "6df7d01885e80d3c486224b04df06cbcd8e39f38b55c5651deb9c216873891a0",
-  "sde_sha256": "dab8c651eaab758d45f5fbb3317692e6fc38cbcad191436c1832ff57c65abf35",
+  "sde_sha256": "56e75b6a80b6e2fe25ccee8e8d7452af48e93476be92f19e2de63112c27a6965",
   "patch_number": 0,
-  "tag_name": "sde-build-3844434",
-  "assets_base_url": "https://github.com/Lalala-Marshall/Pyerite/releases/download/sde-build-3844434/",
+  "tag_name": "sde-build-3851707",
+  "assets_base_url": "https://github.com/Lalala-Marshall/Pyerite/releases/download/sde-build-3851707/",
   "assets": {
-    "latest.json": "https://github.com/Lalala-Marshall/Pyerite/releases/download/sde-build-3844434/latest.json",
-    "item_db_zh.sqlite.gz": "https://github.com/Lalala-Marshall/Pyerite/releases/download/sde-build-3844434/item_db_zh.sqlite.gz",
-    "item_db_en.sqlite.gz": "https://github.com/Lalala-Marshall/Pyerite/releases/download/sde-build-3844434/item_db_en.sqlite.gz",
-    "icons.zip": "https://github.com/Lalala-Marshall/Pyerite/releases/download/sde-build-3844434/icons.zip"
+    "latest.json": "https://github.com/Lalala-Marshall/Pyerite/releases/download/sde-build-3851707/latest.json",
+    "item_db_zh.sqlite.gz": "https://github.com/Lalala-Marshall/Pyerite/releases/download/sde-build-3851707/item_db_zh.sqlite.gz",
+    "item_db_en.sqlite.gz": "https://github.com/Lalala-Marshall/Pyerite/releases/download/sde-build-3851707/item_db_en.sqlite.gz",
+    "icons.zip": "https://github.com/Lalala-Marshall/Pyerite/releases/download/sde-build-3851707/icons.zip"
   },
-  "item_db_zh_sha256": "5443538f74ddc4c5dbf09824549e72dd370c93461b2cef1f9b51d792b5d8f792",
-  "item_db_en_sha256": "5e374cc383133d8f34bd50e211a7e796a2c1025f75f3cc8d293c062c612dbc40"
+  "item_db_zh_sha256": "e96c6f72ae26cddeaa64f6e12de61745e39fb4d8c263996d0bb756297e17165d",
+  "item_db_en_sha256": "307da9d9627a786329b19e0639311798e7d2257841f055793bc9ad18b167f5f0"
 }
